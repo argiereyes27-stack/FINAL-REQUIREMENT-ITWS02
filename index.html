@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>San Leonardo News and Updates</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.jpg">
+</head>
+<body>
+
+<div id="loginPage" class="login-page">
+  <div class="login-box">
+    <h2>San Leonardo News</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Sign In</button>
+    <p id="loginMsg"></p>
+  </div>
+</div>
+
+<div id="mainPage" style="display:none;">
+  <div class="container">
+
+    <aside class="sidebar">
+      <h3>Menu</h3>
+      <button onclick="scrollToSection('home')">Home</button>
+      <button onclick="scrollToSection('gallery')">Gallery</button>
+      <button onclick="scrollToSection('news')">News</button>
+      <button onclick="logout()">Sign Out</button>
+    </aside>
+
+    <main class="content">
+
+      <section id="home">
+        <h1>San Leonardo News and Updates</h1>
+        <p>Student-made website for school purposes.</p>
+      </section>
+
+      <section id="gallery">
+        <h2>Photo Gallery</h2>
+
+        <div class="gallery">
+
+          <div class="photo">
+            <img src="image1.jpg">
+            <p class="caption">
+	𝘾𝙚𝙡𝙚𝙗𝙧𝙖𝙩𝙞𝙣𝙜 𝙩𝙝𝙚 33𝙧𝙙 𝙉𝙖𝙩𝙞𝙤𝙣𝙖𝙡 𝘾𝙝𝙞𝙡𝙙𝙧𝙚𝙣’𝙨 𝙈𝙤𝙣𝙩𝙝!  
+  <span class="dots">...</span>
+  <span class="more-text">
+    November 26, 2025 — we honored our children, our hope, and our future. Together, we remain committed to building a safe, nurturing, and empowering community for every child. ❤️👧🏻🧒🏻✨
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+
+          <div class="photo">
+            <img src="image2.jpg">
+            <p class="caption">
+  𝐒𝐚 𝐛𝐚𝐰𝐚𝐭 𝐩𝐚𝐠𝐬𝐮𝐬𝐮𝐛𝐨𝐤, 𝐒𝐞𝐫𝐛𝐢𝐬𝐲𝐨𝐧𝐠 𝐌𝐚𝐲 𝐏𝐮𝐬𝐨 𝐚𝐧𝐠 𝐬𝐚𝐧𝐝𝐢𝐠𝐚𝐧 𝐧𝐠 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨.
+  <span class="dots">...</span>
+  <span class="more-text">
+   𝐃𝐞𝐜𝐞𝐦𝐛𝐞𝐫 𝟓, 𝟐𝟎𝟐𝟓
+🚨 𝐋𝐃𝐑𝐑𝐌𝐂/𝐎 𝐆𝐚𝐰𝐚𝐝 𝐊𝐀𝐋𝐀𝐒𝐀𝐆 𝟐𝟎𝟐𝟓 𝐀𝐰𝐚𝐫𝐝𝐢𝐧𝐠
+
+Sa ikaapat na pagkakataon, muling ipinamalas ng 𝐋𝐃𝐑𝐑𝐌𝐎 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨 ang kanilang galing at dedikasyon matapos muling makamit ang 𝐆𝐚𝐰𝐚𝐝 𝐊𝐀𝐋𝐀𝐒𝐀𝐆 𝟐𝟎𝟐𝟓 – 𝐅𝐮𝐥𝐥𝐲 𝐂𝐨𝐦𝐩𝐥𝐢𝐚𝐧𝐭! 🎉
+
+Sa pangunguna natin bilang 𝐋𝐃𝐑𝐑𝐌𝐂 𝐂𝐡𝐚𝐢𝐫𝐩𝐞𝐫𝐬𝐨𝐧 𝐚𝐭 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐌𝐚𝐲𝐨𝐫, ang naturang parangal ay 𝐭𝐢𝐧𝐚𝐧𝐠𝐠𝐚𝐩 nina 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐀𝐝𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐚𝐭𝐨𝐫 𝐆𝐚𝐛𝐫𝐢𝐞𝐥𝐥𝐞 𝐀𝐧𝐝𝐫𝐞𝐢 𝐍. 𝐉𝐨𝐬𝐨𝐧 at 𝐋𝐃𝐑𝐑𝐌𝐎 𝐈𝐈𝐈 / 𝐎𝐈𝐂–𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐚𝐥 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 𝐄𝐝𝐡𝐞𝐥 𝐏. 𝐓𝐚𝐥𝐩𝐥𝐚𝐜𝐢𝐝𝐨.
+
+Ang 𝐆𝐚𝐰𝐚𝐝 𝐊𝐀𝐋𝐀𝐒𝐀𝐆 ay pambansang pagkilala sa mga LGU na nangunguna sa kahandaan, mabilis na pagtugon, at kakayahang umangat mula sa sakuna—patunay ng tunay na malasakit para sa kaligtasan ng komunidad laban sa bagyo, pagbaha, lindol, sunog, at iba pang panganib.
+
+Maraming salamat sa inyong dedikasyon at sa patuloy na pag-aalaga sa ating mahal na bayan ng 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨.
+
+𝐌𝐚𝐛𝐮𝐡𝐚𝐲 𝐤𝐚𝐲𝐨—𝐚𝐧𝐠 𝐦𝐚𝐭𝐚𝐭𝐚𝐠 𝐧𝐚 𝐃𝐑𝐑𝐌 𝐓𝐞𝐚𝐦 𝐚𝐭 𝐋𝐆𝐔 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨! ✨
+𝐌𝐚𝐛𝐮𝐡𝐚𝐲 𝐚𝐧𝐠 𝐛𝐚𝐲𝐚𝐧 𝐧𝐠 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨! 🥳
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+
+          <div class="photo">
+            <img src="image3.jpg">
+            <p class="caption">
+   𝗞𝗢𝗥𝗘𝗔 𝗦𝗘𝗔𝗦𝗢𝗡𝗔𝗟 𝗪𝗢𝗥𝗞𝗘𝗥𝗦 – 𝗕𝗔𝗧𝗖𝗛 𝟭 🇵🇭
+  <span class="dots">...</span>
+  <span class="more-text">
+   Ligtas na ✨ 𝗻𝗮𝗸𝗮𝗮𝗹𝗶𝘀 𝗮𝘁 𝗻𝗮𝗸𝗮𝗹𝗮𝗽𝗮𝗴 ✨ sa South Korea ang ating mga kababayan para sa 𝗦𝗲𝗮𝘀𝗼𝗻𝗮𝗹 𝗪𝗼𝗿𝗸𝗲𝗿𝘀 𝗣𝗿𝗼𝗴𝗿𝗮𝗺 🙏🏼❤️
+
+𝗠𝗮𝗿𝗮𝗺𝗶𝗻𝗴 𝘀𝗮𝗹𝗮𝗺𝗮𝘁 sa lahat ng tumulong! 👏🏼💫
+
+💡 Para sa ating workers:
+• 🌟 𝗔𝗹𝗮𝗴𝗮𝗮𝗻 𝗮𝗻𝗴 𝗽𝗿𝗼𝗴𝗿𝗮𝗺𝗮
+• ✅ Sumunod sa mga alituntunin
+• 💼 Ipakita ang magandang asal at propesyonalismo
+
+Sa ganitong paraan, 𝗺𝗮𝘀 𝗺𝗮𝗿𝗮𝗺𝗶 𝗽𝗮 𝘁𝗮𝘆𝗼𝗻𝗴 𝗸𝗮𝗯𝗮𝗯𝗮𝘆𝗮𝗮𝗻 𝗮𝗻𝗴 𝗺𝗮𝘁𝘂𝘁𝘂𝗹𝘂𝗻𝗴𝗮𝗻.🌟
+
+𝗜𝗻𝗴𝗮𝘁 𝗽𝗼 𝗮𝘁 𝗺𝗮𝗯𝘂𝘁𝗶𝗻𝗴 𝘁𝗿𝗮𝗯𝗮𝗵𝗼 𝘀𝗮 𝗞𝗼𝗿𝗲𝗮! 🇵🇭🇰🇷
+
+#MayoraNiñaNagañoJoson #SerbisyongMayPuso
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image4.jpg">
+            <p class="caption">
+   𝗜𝘀𝗮𝗻𝗴 𝗧𝗿𝗮𝗸𝘁𝗼𝗿, 𝗜𝘀𝗮𝗻𝗴 𝗣𝗮𝗴-𝗮𝘀𝗮 𝗽𝗮𝗿𝗮 𝘀𝗮 𝗦𝗮𝗻 𝗟𝗲𝗼𝗻𝗮𝗿𝗱𝗼! ✨
+📅 November 25, 2025
+  <span class="dots">...</span>
+  <span class="more-text">
+    Puno ng pasasalamat ang 𝗟𝗚𝗨 𝗦𝗮𝗻 𝗟𝗲𝗼𝗻𝗮𝗿𝗱𝗼 sa 𝗣𝗵𝗶𝗹𝗠𝗲𝗰𝗵–𝗥𝗖𝗘𝗙 at kay 𝗗𝗶𝗿𝗲𝗰𝘁𝗼𝗿 𝗗𝗶𝗼𝗻𝗶𝘀𝗶𝗼 𝗔𝗹𝘃𝗶𝗻𝗱𝗶𝗮 (𝗗𝗶𝗿𝗲𝗰𝘁𝗼𝗿 𝗜𝗩) sa pagkakaloob ng 𝗳𝗼𝘂𝗿-𝘄𝗵𝗲𝗲𝗹 𝘁𝗿𝗮𝗰𝘁𝗼𝗿 para sa ating mga magsasaka. 🚜🌾
+Ang araw na ito ay hakbang tungo sa mas 𝗺𝗮𝘀𝗮𝗴𝗮𝗻𝗮 at 𝗺𝗮𝗸𝗮 𝗯𝗮𝗴𝗼𝗻𝗴 agrikultura sa ating bayan.
+
+Ang makinaryang ito ay hindi lamang kagamitan—ito ay pag-asa para sa mas mataas na ani, mas mababang gastos, at mas maunlad na kinabukasan ng ating mga magsasaka at kanilang pamilya.
+
+Pinapatunayan nito na ang pamahalaan ng San Leonardo ay kumikilos 𝗵𝗶𝗻𝗱𝗶 𝗹𝗮𝗺𝗮𝗻𝗴 𝗻𝗴 𝗯𝘂𝗼𝗻𝗴 𝘀𝗶𝗴𝗮𝘀𝗶𝗴, 𝗸𝘂𝗻𝗱𝗶 𝗻𝗴 𝗯𝘂𝗼𝗻𝗴 𝗽𝘂𝘀𝗼. 💫
+
+Sama-sama nating itaguyod ang isang 𝗦𝗮𝗻 𝗟𝗲𝗼𝗻𝗮𝗿𝗱𝗼 𝗻𝗮 𝗺𝗮𝘀 𝗺𝗼𝗱𝗲𝗿𝗻𝗼, 𝗺𝗮𝘀 𝗽𝗿𝗼𝗱𝘂𝗸𝘁𝗶𝗯𝗼, 𝗮𝘁 𝗺𝗮𝘀 𝗺𝗮𝘂𝗻𝗹𝗮𝗱 𝗽𝗮𝗿𝗮 𝘀𝗮 𝗹𝗮𝗵𝗮𝘁. ❤️
+
+🔎 𝗣𝗵𝗶𝗹𝗠𝗲𝗰𝗵 𝗥𝗖𝗘𝗙– Philippine Center for Postharvest Development and Mechanization’s implementation of the Rice Competitiveness Enhancement Fund (RCEF) Mechanization Program
+
+🫶🏼 𝗦𝗘𝗥𝗕𝗜𝗦𝗬𝗢𝗡𝗚 𝗠𝗔𝗬 𝗣𝗨𝗦𝗢 🫶🏼
+
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image5.jpg">
+            <p class="caption">
+  𝐍𝐨𝐯𝐞𝐦𝐛𝐞𝐫 𝟐𝟏: Pamamahagi ng 𝐋𝐢𝐛𝐫𝐞𝐧𝐠 𝐇𝐲𝐛𝐫𝐢𝐝 𝐚𝐭 𝐈𝐧𝐛𝐫𝐞𝐝 𝐒𝐞𝐞𝐝𝐬 sa Bayan ng 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨 para sa ating mga magsasaka ngayong 𝐃𝐫𝐲 𝐒𝐞𝐚𝐬𝐨𝐧 𝟐𝟎𝟐𝟓–𝟐𝟎𝟐𝟔. 
+  <span class="dots">...</span>
+  <span class="more-text">
+    Patuloy ang suporta ng Pamahalaang Bayan upang matulungan ang ating mga magsasaka at masigurong mas masagana ang ani sa ating komunidad. Sama-sama tayong magsulong ng mas maunlad na agrikultura sa 𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨! 🫶🏼
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image6.jpg">
+            <p class="caption">
+  𝐈𝐒𝐀𝐍𝐆 𝐋𝐀𝐁𝐀𝐍 𝐊𝐎𝐍𝐓𝐑𝐀 𝐃𝐄𝐍𝐆𝐔𝐄 🦟🚫
+  <span class="dots">...</span>
+  <span class="more-text">
+    Sa kasagsagan ng maulang panahon at sunod-sunod na malalakas na bagyo, tumataas ang panganib ng dengue sa ating komunidad. Ang sama-sama nating dedikasyon ay nagsisiguro na ang bawat pamilya ay may sapat na kaalaman at proteksyon.
+
+Ang tagumpay laban sa dengue ay nakasalalay sa pagtutulungan ng lahat—pamilya, komunidad, at lokal na pamahalaan. Sa tamang impormasyon, maagap na aksyon, at pagkakaisa, sama-sama nating mapipigilan ang dengue. 💪🏻
+
+📌𝐏𝐀𝐀𝐋𝐀𝐋𝐀
+Kung nakararanas ng sintomas ng dengue o may mga katanungan ukol sa sakit, makipag-ugnayan sa inyong Health Center o sa inyong mga Barangay.
+
+📌𝐄𝐌𝐄𝐑𝐆𝐄𝐍𝐂𝐘 𝐂𝐎𝐍𝐓𝐀𝐂𝐓𝐒
+📞 SAN LEONARDO HOSPITAL: (044) 950-4246
+📞 SUPER HEALTH CENTER: (0916) 374 5414
+📞 RHU 2: (0916) 700 9693
+
+Ligtas na San Leonardo, malusog ang bawat mamamayan—isang laban kontra dengue!❤️
+
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image7.jpg">
+            <p class="caption">
+   𝗕𝗜𝗚𝗔𝗦 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗠𝗔𝗦𝗔 sa Barangay Diversion, San Leonardo — Mula sa #AlagangUmali 
+  <span class="dots">...</span>
+  <span class="more-text">
+   Naganap po noong 📅 November 18 ang pamamahagi ng bigas sa Barangay Diversion, San Leonardo, Nueva Ecija sa halagang 𝟮𝟬 𝗽𝗲𝘀𝗼𝘀 𝗽𝗲𝗿 𝗸𝗶𝗹𝗼, bilang tulong po sa ating mga pamilyang nangangailangan ng mas abot-kayang bilihin. ✨
+
+Taos-pusong pasasalamat po sa ating mahal na 𝗚𝗼𝗯𝗲𝗿𝗻𝗮𝗱𝗼𝗿 𝗢𝘆𝗶𝗲 𝗨𝗺𝗮𝗹𝗶, sa 𝗜𝗻𝗮 𝗻𝗴 𝗟𝗮𝗹𝗮𝘄𝗶𝗴𝗮𝗻 𝗖𝗵𝗲𝗿𝗿𝘆 𝗨𝗺𝗮𝗹𝗶, at kay 𝗩𝗶𝗰𝗲 𝗚𝗼𝗯𝗲𝗿𝗻𝗮𝗱𝗼𝗿 𝗟𝗲𝗺𝗼𝗻 𝗨𝗺𝗮𝗹𝗶 sa kanilang patuloy na suporta at mga programang naglilingkod po sa bawat Novo Ecijano. ❤️
+
+Ang pamamahagi noong Nov. 18 ay nakalaan sa Barangay Diversion. Huwag mag-alala, may susunod na schedule sa ibang barangay!
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image8.jpg">
+            <p class="caption">
+  𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨 𝐃𝐢𝐬𝐭𝐫𝐢𝐜𝐭 𝐬𝐡𝐢𝐧𝐞𝐬 𝐬𝐚 𝐃𝐚𝐧𝐜𝐞𝐬𝐩𝐨𝐫𝐭 2025!
+  <span class="dots">...</span>
+  <span class="more-text">
+   12 𝐆𝐎𝐋𝐃 medals & 𝐂𝐋𝐑𝐀𝐀 qualifiers! 💃🕺
+Congrats kay 𝐃𝐞𝐰𝐚𝐲𝐧𝐞 𝐕𝐞𝐫𝐧𝐨𝐦 𝐄. 𝐏𝐫𝐢𝐧𝐜𝐢𝐩𝐞 & 𝐀𝐥𝐞𝐱𝐳𝐲𝐬 𝐊𝐚𝐭𝐞 𝐏. 𝐌𝐚𝐭𝐢𝐚𝐬 at 𝐀𝐫𝐝𝐚𝐧 𝐂𝐡𝐚𝐦𝐩 𝐌. 𝐒𝐚𝐦𝐬𝐨𝐧 & 𝐒𝐞𝐟𝐟 𝐀𝐧𝐠𝐞𝐥𝐚 𝐒. 𝐌𝐚𝐭𝐞𝐨 mula sa 𝐓𝐚𝐠𝐮𝐦𝐩𝐚𝐲 𝐍𝐚𝐠𝐚ñ𝐨 𝐄𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐫𝐲 𝐒𝐜𝐡𝐨𝐨𝐥! 👏🏼
+
+Maraming salamat sa ating mga coaches & teachers, sa principal, at PSDS sa guidance at support. 🌟
+Proud tayo sa ating kabataan—future champions ng San Leonardo! 🏆❤️
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image9.jpg">
+            <p class="caption">
+  𝗨𝗣𝗗𝗔𝗧𝗘 | 𝗠𝗮𝗵𝗮𝗿𝗹𝗶𝗸𝗮 𝗛𝗶𝗴𝗵𝘄𝗮𝘆, 𝗖𝗮𝘀𝘁𝗲𝗹𝗹𝗮𝗻𝗼, 𝗦𝗮𝗻 𝗟𝗲𝗼𝗻𝗮𝗿𝗱𝗼, 𝗡𝘂𝗲𝘃𝗮 𝗘𝗰𝗶𝗷𝗮
+  <span class="dots">...</span>
+  <span class="more-text">
+    Na-clear na at 𝗽𝗮𝘀𝘀𝗮𝗯𝗹𝗲 𝗻𝗮 𝗽𝗼 muli ang bahagi ng Maharlika Highway sa Barangay Castellano, San Leonardo, Nueva Ecija matapos bumagsak ang mga kable ng 𝗧𝗲𝗿𝗿𝗮 𝗦𝗼𝗹𝗮𝗿 𝗣𝗵𝗶𝗹𝗶𝗽𝗽𝗶𝗻𝗲𝘀 𝗜𝗻𝗰. ⚡
+
+Ang pagbagsak ng kable sa highway ay sanhi ng 𝗽𝗮𝗴𝗯𝗮𝗴𝘀𝗮𝗸 𝗻𝗴 𝗶𝘀𝗮𝗻𝗴 𝘁𝗼𝘄𝗲𝗿, na dulot ng  𝗽𝗮𝗴𝗸𝗮𝘄𝗮𝗹𝗮 𝗻𝗴 𝗮𝗻𝗰𝗵𝗼𝗿 𝗯𝗼𝗹𝘁𝘀 𝗮𝗻𝗱 𝗻𝘂𝘁𝘀 𝗻𝗴 𝟯 𝗹𝗲𝗴𝘀, iniwan lamang ang isang leg para hindi tuluyang bumagsak ang tower. Ang insidente ay nagdulot ng malaking pinsala sa tower.
+
+🙏🏼 𝗠𝗮𝗯𝘂𝘁𝗶 𝗻𝗮 𝗹𝗮𝗺𝗮𝗻𝗴 𝘄𝗮𝗹𝗮 𝗽𝗼𝗻𝗴 𝗻𝗮𝗶𝘂𝗹𝗮𝘁 𝗻𝗮 𝗰𝗮𝘀𝘂𝗮𝗹𝘁𝘆 sa nasabing pangyayari.
+
+⚠️ 𝗣𝗮𝗮𝗹𝗮𝗹𝗮 𝗽𝗼 𝘀𝗮 𝗹𝗮𝗵𝗮𝘁: Iwasan po nating sirain o nakawin ang mga bahagi ng mga imprastruktura.
+Ang ganitong gawain ay 𝗹𝗮𝗯𝗮𝗴 𝘀𝗮 𝗯𝗮𝘁𝗮𝘀 at may katapat na parusang pagkakakulong, bukod sa panganib na maaaring idulot nito sa ating mga kababayan.
+
+Maraming salamat po sa mga ahensya at indibidwal na agad tumugon at tumulong sa mabilisang pag-clear ng kalsada.
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		  <div class="photo">
+            <img src="image10.jpg">
+            <p class="caption">
+  The Local Government Unit of San Leonardo, in coordination with the Department of the Interior and Local Government (DILG), inaugurated the newly installed 19-unit solar streetlights along Santiago Boulevard, San Leonardo, Nueva Ecija.
+  <span class="dots">...</span>
+  <span class="more-text">
+   The project came to fruition through the FY 2024 Seal of Good Local Governance Incentive Fund (SGLGIF) — an incentive granted by the DILG to support the priority projects of LGUs conferred with the Seal of Good Local Governance (SGLG).
+
+The inauguration was led by Hon. Mayor Niña Pauline N. Joson and graced by Dir. Araceli A. San Jose, CESO III, Regional Director of DILG Region III, and Atty. Ofelio A. Tactac, Jr., CESO V, Provincial Director of DILG Nueva Ecija.
+
+The project aims to reduce road accidents and enhance the municipality’s economic activities by providing safer and well-lit road access for residents and motorists during nighttime.
+
+#TresTheBest #Uhay🌾
+#SGLGIF2024
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		   <div class="photo">
+            <img src="image11.jpg">
+            <p class="caption">
+  𝐁𝐚𝐲𝐚𝐧𝐢𝐡𝐚𝐧 𝐢𝐧 𝐀𝐜𝐭𝐢𝐨𝐧 – 𝐏𝐫𝐞𝐞𝐦𝐩𝐭𝐢𝐯𝐞 𝐄𝐯𝐚𝐜𝐮𝐚𝐭𝐢𝐨𝐧
+  <span class="dots">...</span>
+  <span class="more-text">
+    𝐒𝐚𝐧 𝐋𝐞𝐨𝐧𝐚𝐫𝐝𝐨, 𝐍𝐮𝐞𝐯𝐚 𝐄𝐜𝐢𝐣𝐚 | 𝐋𝐢𝐧𝐠𝐠𝐨, 𝟗 𝐍𝐨𝐛𝐲𝐞𝐦𝐛𝐫𝐞 𝟐𝟎𝟐𝟓
+
+Kahapon, 𝐝𝐢𝐧𝐚𝐥𝐚𝐰 𝐚𝐭 𝐤𝐢𝐧𝐚𝐦𝐮𝐬𝐭𝐚 namin ang mga evacuees sa barangay at LGU evacuation centers. ✅
+
+✔️ 𝐁𝐚𝐬𝐢𝐜 𝐧𝐞𝐞𝐝𝐬 𝐚𝐭 𝐢𝐛𝐚 𝐩𝐚𝐧𝐠 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥𝐬  – kumpleto at maayos
+✔️ 𝐒𝐚𝐟𝐞𝐭𝐲 𝐚𝐭 𝐜𝐨𝐦𝐟𝐨𝐫𝐭  ng bawat pamilya, priority ❤️
+
+🙏🏼 𝐒𝐚𝐥𝐚𝐦𝐚𝐭 𝐬𝐚 𝐦𝐠𝐚 𝐤𝐚𝐩𝐢𝐭𝐚𝐧, 𝐛𝐚𝐫𝐚𝐧𝐠𝐚𝐲 𝐨𝐟𝐟𝐢𝐜𝐢𝐚𝐥𝐬, 𝐃𝐑𝐑𝐌, 𝐌𝐒𝐖𝐃, 𝐏𝐍𝐏, 𝐁𝐅𝐏 𝐚𝐭 𝐛𝐮𝐨𝐧𝐠 𝐋𝐆𝐔 𝐭𝐞𝐚𝐦 sa inyong tulong at maayos na pag-asikaso, ligtas at handa ang ating komunidad!
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+		  
+		   <div class="photo">
+            <img src="image12.jpg">
+            <p class="caption">
+   𝗣𝗔𝗔𝗟𝗔𝗟𝗔 𝗠𝗨𝗟𝗔 𝗦𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟𝗜𝗧𝗬 𝗢𝗙 𝗦𝗔𝗡 𝗟𝗘𝗢𝗡𝗔𝗥𝗗𝗢!
+  <span class="dots">...</span>
+  <span class="more-text">
+    𝗠𝗮𝘆 𝗺𝗴𝗮 𝘁𝗮𝗼𝗻𝗴 𝘂𝗺𝗶𝗶𝗸𝗼𝘁 𝗻𝗮 𝗻𝗮𝗴-𝗮𝗮𝗹𝗼𝗸 𝗻𝗴 𝗽𝗲𝗿𝗮 𝗼 𝗰𝗿𝘆𝗽𝘁𝗼𝗰𝘂𝗿𝗿𝗲𝗻𝗰𝘆 𝗸𝗮𝗽𝗮𝗹𝗶𝘁 𝗻𝗴 𝗲𝘆𝗲 𝘀𝗰𝗮𝗻 (𝗶𝗿𝗶𝘀/𝗿𝗲𝘁𝗶𝗻𝗮 𝘀𝗰𝗮𝗻).
+
+❌ 𝗛𝘂𝘄𝗮𝗴 𝗺𝗮𝗴𝗽𝗮𝗹𝗼𝗸𝗼!
+𝗔𝗻𝗴 𝗶𝗿𝗶𝘀 𝗺𝗼 𝗮𝘆 𝘀𝗲𝗻𝘀𝗶𝘁𝗶𝗯𝗼𝗻𝗴 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹 𝗱𝗮𝘁𝗮 𝗻𝗮 𝗺𝗮𝗮𝗮𝗿𝗶𝗻𝗴 𝗴𝗮𝗺𝗶𝘁𝗶𝗻 𝘀𝗮 𝗶𝗱𝗲𝗻𝘁𝗶𝘁𝘆 𝘁𝗵𝗲𝗳𝘁 𝗼 𝘀𝗰𝗮𝗺.
+
+🔎 𝗠𝗮𝗴-𝘃𝗲𝗿𝗶𝗳𝘆 𝗺𝘂𝗻𝗮 𝗯𝗮𝗴𝗼 𝘀𝘂𝗺𝘂𝗯𝗼𝗸.
+🏥 𝗠𝗮𝗴𝗽𝗮-𝘀𝗰𝗮𝗻 𝗹𝗮𝗻𝗴 𝘀𝗮 𝗹𝗶𝘀𝗲𝗻𝘀𝘆𝗮𝗱𝗼𝗻𝗴 𝗸𝗹𝗶𝗻𝗶𝗸𝗮.
+
+📢 𝗜-𝗿𝗲𝗽𝗼𝗿𝘁 𝗮𝗴𝗮𝗱 𝗮𝗻𝗴 𝗺𝗴𝗮 𝗸𝗮𝗵𝗶𝗻𝗮-𝗵𝗶𝗻𝗮𝗹𝗮𝗻𝗴 𝗮𝗸𝘁𝗶𝗯𝗶𝗱𝗮𝗱 𝘀𝗮 𝗶𝗻𝘆𝗼𝗻𝗴 𝗕𝗮𝗿𝗮𝗻𝗴𝗮𝘆, 𝗟𝗚𝗨, 𝗣𝗡𝗣, 𝗼 𝗱𝗶𝗿𝗲𝗸𝘁𝗮 𝘀𝗮 𝗡𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗣𝗿𝗶𝘃𝗮𝗰𝘆 𝗖𝗼𝗺𝗺𝗶𝘀𝘀𝗶𝗼𝗻 (𝗡𝗣𝗖).
+  </span>
+  <span class="more"> See more</span>
+</p>
+
+          </div>
+
+        </div>
+      </section>
+
+      <section id="news">
+        <h2>News Details</h2>
+
+        <div class="news-box">
+          <h3>READ THIS!</h3>
+          <p>All images and information featured on this website are the intellectual property of the San Leonardo Local Government Unit (LGU). The creator of this website does not claim ownership of these materials.</p>
+        </div>
+      </section>
+
+      <footer>
+        <p>This website is a non-official project and does not represent the official website of San Leonardo. It is intended for educational purposes only.</p>
+		<p>Developed By: Argie Reyes</p>
+      </footer>
+
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
